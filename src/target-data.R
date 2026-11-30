@@ -5,7 +5,7 @@ rm(list = ls())
 
 # Installation
 pack_to_install <- c("dplyr", "purrr", "jsonlite", "httr", "MMWRweek",
-                     "stringr", "tidyr")
+                     "stringr", "tidyr", "readr")
 if (length(which(!(pack_to_install %in% rownames(installed.packages())))) > 0) {
   pack_to_install <- pack_to_install[which(!(pack_to_install %in%
                                                rownames(installed.packages())))]
@@ -18,6 +18,7 @@ library(purrr)     # for list management
 library(dplyr)     # for data frame management
 library(httr)
 library(MMWRweek)
+library(readr)
 
 # Prerequisite -----------------------------------------------------------------
 # Source utils function

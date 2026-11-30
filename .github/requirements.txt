@@ -1,8 +1,9 @@
-# Packages required for the truth data update (update 20250313)
+# Packages required for the truth data update (update 20261130)
 dplyr
 httr
 jsonlite
 MMWRweek
 purrr
+readr
 stringr
 tidyr
